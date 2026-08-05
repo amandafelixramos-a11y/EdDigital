@@ -1,1 +1,10 @@
+body{
+  padding: 25px;
+}
+.title {
+	color: white;
+}
+.cor-fundo{
+  background-color: #00BFFF;
+}
 
